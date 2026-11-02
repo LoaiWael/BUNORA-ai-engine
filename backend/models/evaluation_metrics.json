@@ -1,0 +1,7 @@
+{
+    "best_model": "Gradient Boosting",
+    "test_mae": 1.9243,
+    "baseline_mae": 2.1177,
+    "test_rmse": 5.5728,
+    "test_r2": 0.0249
+}

@@ -1,0 +1,7 @@
+Model,CV_MAE_Mean,CV_MAE_Std
+Gradient Boosting,1.6992,0.1534
+Ridge Regression,1.7059,0.1211
+Linear Regression,1.7321,0.1229
+Random Forest,1.7538,0.1674
+XGBoost,1.8132,0.2064
+Extra Trees,1.8342,0.213
