@@ -1,7 +1,7 @@
 # ☕ BUNORA — Coffee Intelligence Platform
 
 <p align="center">
-  <img src="docs/assets/bunora-logo.png" alt="BUNORA Logo" width="180"/>
+  <img src="docs/assets/bunora-logo.png" alt="BUNORA Logo" width="325"/>
 </p>
 
 <h3 align="center">Understand Your Coffee. Discover Its Quality. Brew It Better.</h3>
