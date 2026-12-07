@@ -29,9 +29,18 @@
 3. Open `http://localhost:8000/docs` for the interactive Swagger UI.
 
 ## API Endpoints
-- `GET /` — Health check (`{"status": "ok", "model_loaded": true}`).
-- `POST /predict` — Predicts `Total.Cup.Points`.
+- `GET /` — Health check (`{"status": "ok", "model_loaded": true, "dataset_loaded": true}`).
+- `GET /models` — Full `/models` page payload (`summary`, `models` comparison list, and 12-step `pipeline_steps`).
+- `GET /models/metrics` — Active model evaluation metrics and training metadata.
+- `GET /models/comparison` — Ranked model comparison results (Baseline + candidate ML models).
+- `GET /dataset` — Full `/dataset` explorer payload (`stats`, `excluded_sensory_features`, `top_origins`, `processing_breakdown`).
+- `GET /dataset/stats` — Core dataset KPIs (`total_records`, species counts, origins, varieties, score range).
+- `GET /dataset/options` — Distinct `species`, `countries`, `varieties`, `processing_methods`, and 6 coffee `presets`.
+- `GET /dataset/samples` — Paginated and filterable records from `datasets/merged_data_cleaned.csv`.
+- `POST /predict` — Predicts `Total.Cup.Points` along with `tier`, `confidence_margin`, `expected_range`, `percentile`, `dataset_comparison`, counterfactual `breakdown`, and Arabic `recommendations` (accepts both `snake_case` and frontend `camelCase` keys).
   - Body: `{ "species": "Arabica", "country_of_origin": "Ethiopia", "variety": "Heirloom", "processing_method": "Washed / Wet" }`
+- `GET /predict/stats` — Dataset score benchmarks (tier & score distributions, SCA thresholds) and live session prediction statistics.
+- `GET /predict/options` — Dropdown options and presets for the `/predict` studio form.
 - `POST /recommend` — Returns brewing, storage, and education recommendations.
   - Body: `{ "roast_level": "Light", "processing_method": "Natural" }`
 
